@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Memory Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Emoji Memory Game</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="label">Moves:</span>
+                    <span id="moves" class="value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Matches:</span>
+                    <span id="matches" class="value">0/8</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Time:</span>
+                    <span id="timer" class="value">0s</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="difficulty-selector" id="difficultySelector">
+            <h2>Select Difficulty</h2>
+            <div class="difficulty-buttons">
+                <button class="difficulty-btn" data-difficulty="easy">Easy (4x4)</button>
+                <button class="difficulty-btn" data-difficulty="medium">Medium (4x6)</button>
+                <button class="difficulty-btn" data-difficulty="hard">Hard (6x6)</button>
+            </div>
+        </div>
+
+        <div id="gameBoard" class="game-board"></div>
+
+        <div class="controls">
+            <button id="resetBtn" class="btn btn-primary">New Game</button>
+            <button id="hintBtn" class="btn btn-secondary">💡 Hint</button>
+        </div>
+
+        <div id="winModal" class="modal hidden">
+            <div class="modal-content">
+                <h2>🎉 You Won!</h2>
+                <p>Congratulations! You completed the game!</p>
+                <div class="win-stats">
+                    <p>Moves: <span id="finalMoves">0</span></p>
+                    <p>Time: <span id="finalTime">0s</span></p>
+                </div>
+                <button id="playAgainBtn" class="btn btn-primary">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
